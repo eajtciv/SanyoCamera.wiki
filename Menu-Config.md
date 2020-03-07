@@ -1,5 +1,5 @@
-ライトに関する設定
-※コンフィグファイルはUserData/_scripts/config/SanyoCamera.jsonに保存されます
+ライトに関する設定  
+※コンフィグファイルは ```UserData/_scripts/config/SanyoCamera.json``` に保存されます
 
 ![](https://raw.githubusercontent.com/eajtciv/SanyoCamera/master/docs/img/tab-config.svg)
 
