@@ -1,4 +1,5 @@
 ライトに関する設定
+※コンフィグファイルはUserData/_scripts/config/SanyoCamera.jsonに保存されます
 
 ![](https://raw.githubusercontent.com/eajtciv/SanyoCamera/master/docs/img/tab-config.svg)
 
@@ -7,7 +8,8 @@
 1. [スクリプトのスクリーンショット設定](#ScriptScreenshotConfig)
 
 ### KeyConfig
-
+ボタンを押すと表示が ***[PRESS]...*** に変わり、そのの間はキー入力待機状態です  
+未設定へは ***Esc*** 長押しです。 ***None*** になっていれば未設定状態です
 | Name | Description |
 ----|---- 
 | Camera Menu | メニューを開くキー |
@@ -18,7 +20,9 @@
 | Script Screenshot | スクリプトスクリーンショットの撮影キー |
 
 ### ScriptScreenshotConfig
-- Render Screenshot レンダーテクスチャを使用した撮影とUnityのCaptureScreenshotメソッドの切り替え
-- Resolution 撮影解像度設定
-- Path 保存フォルダ設定
-- OpenDirectory 保存先を開く
+- ***Render Screenshot*** 撮影方法をRenderTextureとCaptureScreenshotを切り替え
+- ***Resolution*** 撮影解像度設定  
+  初期はDCI 4Kに設定されています
+- ***Path*** 保存フォルダ設定  
+  初期設定はHD_SSに設定されています
+- ***OpenDirectory*** 保存先を開く
